@@ -21,8 +21,9 @@ export function CartDrawer() {
   };
 
   return (
+    // Full screen on phones; exactly half the page from tablet up.
     <Modal open={panel === "cart"} onClose={closePanel} label="Shopping bag" variant="right"
-      className="flex w-full flex-col md:w-(--panel-w)">
+      className="flex w-full flex-col md:w-1/2">
       <div className="px-pad flex h-(--header-h) shrink-0 items-center justify-between border-b border-line">
         <h2 className="label font-sans">Bag ({cart?.quantity ?? 0})</h2>
         <button id="cart-close" type="button" onClick={closePanel} aria-label="Close bag" className="-m-3 p-3"><CloseIcon /></button>
