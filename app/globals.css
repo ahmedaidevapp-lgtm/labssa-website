@@ -7,9 +7,7 @@
   --color-*: initial;
   --color-brand-red: #E14546; /* hero logo only */
   --color-ink: #111111;
-  --color-bg-cream: #F5F0E6; /* option A */
-  --color-bg-alt: #FFFFFF; /* option B */
-  --color-bg: var(--color-bg-cream); /* ← change this one line to switch the site */
+  --color-bg: #F5F0E6; /* cream, chosen 2026-12-02 over white */
   /* CONTOURS: every border is 1px solid. Two tones only, by role:
      line = dividers, panels, edges. line-strong = the resting outline of a control the visitor
      operates (size boxes, inputs), kept at 3:1 contrast as WCAG requires. Ink = selected / focused. */
@@ -114,8 +112,6 @@
 html[data-consent="pending"] { --banner-h: 108px; }
 @media (min-width: 48rem) { html[data-consent="pending"] { --banner-h: 57px; } }
 
-/* Dev-only cream/white comparison (components/ui/BgToggle.tsx). */
-html[data-bg="alt"] { --color-bg: var(--color-bg-alt); }
 
 @layer base {
   html { scroll-padding-top: calc(var(--header-h) + 16px); background: var(--color-bg); color: var(--color-ink); -webkit-text-size-adjust: 100%; }

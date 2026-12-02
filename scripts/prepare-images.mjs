@@ -3,8 +3,8 @@
  *
  * WHY: the originals sit on grey studio grounds (a different grey per product). Placed as-is they
  * would read as visible boxes on the page. This script isolates the garment, keeps its natural
- * shadow as semi-transparent black, and drops the ground, so the same file works on cream
- * (--color-bg) AND on white (--color-bg-alt). The originals are never modified.
+ * shadow as semi-transparent black, and drops the ground, so the same file sits cleanly on the page
+ * cream (--color-bg) or any other light ground. The originals are never modified.
  *
  * Usage: npm run images   (macOS 14+, needs the Xcode command line tools for the Vision mask)
  */
@@ -114,7 +114,7 @@ for (const [src, l, t, w, name] of [
 
 /* ── Open Graph images, 1200×630 on the page cream ────────────────────────── */
 mkdirSync("public/og", { recursive: true });
-// Keep in step with --color-bg-cream in app/globals.css (static files can't read CSS variables).
+// Keep in step with --color-bg in app/globals.css (static files can't read CSS variables).
 const PAPER = "#F5F0E6";
 const logo = await sharp("public/brand/labssa-black.svg", { density: 200 }).resize(220).png().toBuffer();
 const garment = (name, h) => sharp(`${OUT}/${name}.webp`).resize({ height: h }).png().toBuffer();

@@ -13,7 +13,7 @@ npm run build && npm start
 | What | Where |
 |---|---|
 | Colors, fonts, type sizes | `app/globals.css` (`@theme`), font files in `lib/fonts.ts` |
-| Cream or white | `--color-bg` in `app/globals.css` |
+| Page colour (cream) | `--color-bg` in `app/globals.css` |
 | Products (mock) | `lib/products.mock.ts` |
 | Mock/Shopify switch | `lib/commerce.ts` (`COMMERCE_MODE`) |
 | Email address, Instagram | `lib/site.ts` |
@@ -43,5 +43,4 @@ npm run build && npm start
 - [ ] Newsletter, notify-me and contact delivery (TODOs in `app/actions.ts`). Until then they work in mock mode only;
       in Shopify mode they tell the visitor to write by email rather than losing the message
 - [ ] `NEXT_PUBLIC_SITE_URL`
-- [ ] Choose cream or white, then delete `components/ui/BgToggle.tsx` and `components/ui/GridOverlay.tsx` (dev-only 12-column grid, key G)
 - [ ] Swipe through the hero on a real iPhone

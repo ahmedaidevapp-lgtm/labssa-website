@@ -2,8 +2,8 @@
 import { useEffect, useState } from "react";
 
 /**
- * TEMPORARY, development only: the 12-column grid the layout is aligned to (same gutter and gap
- * tokens as the pages). Toggle with the button or the G key. Remove with BgToggle before launch.
+ * Development only: the 12-column grid the layout is aligned to (same gutter and gap
+ * tokens as the pages). Toggle with the button or the G key. Never rendered in production.
  */
 export function GridOverlay() {
   const [on, setOn] = useState(false);
@@ -21,7 +21,7 @@ export function GridOverlay() {
       <button
         type="button" onClick={() => setOn(!on)} aria-pressed={on}
         className="label fixed right-3 z-[90] border border-ink bg-bg px-3 py-2"
-        style={{ bottom: "calc(var(--banner-h) + 224px)" }}
+        style={{ bottom: "calc(var(--banner-h) + 176px)" }}
       >
         Dev: Grid {on ? "on" : "off"}
       </button>

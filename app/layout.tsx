@@ -7,7 +7,6 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { MenuOverlay } from "@/components/layout/MenuOverlay";
 import { Providers } from "@/components/providers";
-import { BgToggle } from "@/components/ui/BgToggle";
 import { GridOverlay } from "@/components/ui/GridOverlay";
 import { displayFace, sansFace } from "@/lib/fonts";
 import { pageMetadata } from "@/lib/metadata";
@@ -43,7 +42,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <CartDrawer />
           <CookieBanner />
           <Analytics />
-          {process.env.NODE_ENV === "development" && <><BgToggle /><GridOverlay /></>}
+          {process.env.NODE_ENV === "development" && <GridOverlay />}
         </Providers>
       </body>
     </html>
