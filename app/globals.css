@@ -23,13 +23,13 @@
   --font-sans: var(--face-sans), system-ui, sans-serif;
 
   /* Large and confident … */
-  --text-hero: clamp(2.75rem, 7.2vw, 7rem);
+  --text-hero: clamp(2.75rem, 7.2vw, 6.5rem); /* max reached at 1440 */
   --text-hero--line-height: 1;
   --text-hero--letter-spacing: -0.02em;
-  --text-title: clamp(2.25rem, 4.2vw, 4rem);
+  --text-title: clamp(2.25rem, 4.2vw, 3.75rem);
   --text-title--line-height: 1.04;
   --text-title--letter-spacing: -0.015em;
-  --text-statement: clamp(1.75rem, 3.1vw, 3rem);
+  --text-statement: clamp(1.75rem, 3.1vw, 2.75rem);
   --text-statement--line-height: 1.18;
   --text-statement--letter-spacing: -0.01em;
   /* … small and precise. */
@@ -43,24 +43,52 @@
   --breakpoint-xs: 24rem;
 }
 
+/* ────────────────────────────────────────────────────────────────────────────
+   SCALE TOKENS: layout sizes. Nothing here grows past the 1440px container.
+   ──────────────────────────────────────────────────────────────────────────── */
 :root {
-  --gutter: 20px;
+  --container-max: 1440px;
+  /* Side padding inside the container: 20 phone, 32 tablet, 48 desktop. */
+  --pad: 20px;
+  /* The content edge. On screens wider than the container it moves inward, so the header logo, page
+     content, footer and hero logo all share one left edge without wrapping every section. */
+  --gutter: max(var(--pad), (100vw - var(--container-max)) / 2 + var(--pad));
+  /* Space between grid columns (never the outer gutter, which widens on big screens). */
+  --grid-gap: var(--pad);
+  /* Running text: about 64 characters per line, at whatever size the text is set. */
+  --measure: 32em;
+
   --header-h: 56px;
   --header-logo-w: 92px;
+  --footer-logo-w: 128px;
   --logo-ratio: 0.2814; /* height / width of the wordmark */
   --hero-logo-w: 75vw;
+  --icon: 20px; /* menu, close, arrows */
+  --panel-w: 480px; /* cart drawer, size guide */
+
+  /* Product photo frames: transparent cut-outs, contained (never cropped), with breathing room. */
+  --frame-pad: 6%;
+  /* Cards: tall enough to feel important, short enough that image + name + price fit on screen. */
+  --card-max-h: max(320px, 100svh - var(--header-h) - 176px);
+  /* Product page photos: the whole garment fits on screen without scrolling. */
+  --gallery-max-h: min(85svh, 100svh - var(--header-h) - 48px);
+
   --banner-h: 0px;
   /* Mobile: the pause / shop row sits below the logo. Desktop: they share one baseline. */
   --hero-row: 60px;
 }
 @media (min-width: 48rem) {
   :root {
-    --gutter: 40px;
+    --pad: 32px;
     --header-h: 64px;
     --header-logo-w: 108px;
-    --hero-logo-w: 40vw;
+    --footer-logo-w: 160px;
+    --hero-logo-w: min(40vw, 560px);
     --hero-row: 0px;
   }
+}
+@media (min-width: 64rem) {
+  :root { --pad: 48px; }
 }
 /* Space reserved while the consent banner is open, set before first paint so nothing jumps. */
 html[data-consent="pending"] { --banner-h: 108px; }
@@ -84,7 +112,11 @@ html[data-bg="alt"] { --color-bg: var(--color-bg-alt); }
 
 @utility label { font-size: var(--text-label); line-height: 1.4; letter-spacing: 0.04em; text-transform: uppercase; }
 @utility px-gutter { padding-inline: var(--gutter); }
+/* Inside side panels (cart, size guide): plain padding, never the widening page gutter. */
+@utility px-pad { padding-inline: var(--pad); }
 @utility pt-header { padding-top: var(--header-h); }
+/* A product photo inside its frame: whole garment, centred, consistent breathing room. */
+@utility frame-img { object-fit: contain; padding: var(--frame-pad); }
 
 /* Underline that draws in from the left on hover. */
 @utility draw {

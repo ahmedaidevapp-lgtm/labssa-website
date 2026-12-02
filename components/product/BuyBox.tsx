@@ -126,7 +126,7 @@ function Row({ title, open, children }: { title: string; open?: boolean; childre
         <h2 className="label font-sans">{title}</h2>
         <span aria-hidden="true" className="relative size-2.5 before:absolute before:inset-x-0 before:top-1/2 before:h-px before:bg-ink after:absolute after:inset-y-0 after:left-1/2 after:w-px after:bg-ink after:transition-transform after:duration-500 group-open:after:scale-y-0" />
       </summary>
-      <div className="reveal max-w-prose pb-7 pr-8">{children}</div>
+      <div className="reveal max-w-(--measure) pb-7 pr-8">{children}</div>
     </details>
   );
 }

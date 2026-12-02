@@ -108,7 +108,7 @@ export function Hero({ children }: { children: ReactNode }) {
               type="button" onClick={() => openPanel("menu")} aria-label="Open menu" aria-haspopup="dialog"
               className="absolute left-(--gutter) top-0 -ml-3 flex h-(--header-h) items-center p-3"
             >
-              <MenuIcon className="w-7" />
+              <MenuIcon />
             </button>
             <div
               className="absolute inset-x-(--gutter) flex items-end justify-between md:block"

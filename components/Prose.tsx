@@ -11,7 +11,7 @@ export function Prose({ title, sections }: { title: string; sections: { heading:
         {sections.map((s) => (
           <section key={s.heading} className="grid gap-x-8 gap-y-3 border-b border-line py-8 md:grid-cols-3 md:py-10">
             <h2 className="label font-sans">{s.heading}</h2>
-            <div className="max-w-prose md:col-span-2">{s.body}</div>
+            <div className="max-w-(--measure) md:col-span-2">{s.body}</div>
           </section>
         ))}
       </div>

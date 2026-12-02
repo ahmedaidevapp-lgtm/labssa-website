@@ -62,9 +62,9 @@ function Viewer({ images, index, onChange }: Props & { index: number }) {
         className="absolute right-(--gutter) top-0 -mr-3 flex h-(--header-h) items-center p-3"><CloseIcon /></button>
       {many && (
         <div className="absolute inset-x-(--gutter) bottom-3 flex items-center justify-between">
-          <button type="button" aria-label="Previous photo" className="-ml-3 p-3" onClick={() => onChange((index - 1 + images.length) % images.length)}><ArrowIcon className="w-6 rotate-180" /></button>
+          <button type="button" aria-label="Previous photo" className="-ml-3 p-3" onClick={() => onChange((index - 1 + images.length) % images.length)}><ArrowIcon className="w-(--icon) rotate-180" /></button>
           <span className="label tabular-nums" role="status">{index + 1} / {images.length}</span>
-          <button type="button" aria-label="Next photo" className="-mr-3 p-3" onClick={() => onChange((index + 1) % images.length)}><ArrowIcon className="w-6" /></button>
+          <button type="button" aria-label="Next photo" className="-mr-3 p-3" onClick={() => onChange((index + 1) % images.length)}><ArrowIcon /></button>
         </div>
       )}
     </>

@@ -25,7 +25,7 @@ export function Footer() {
         </nav>
       </div>
       <div className="mt-20 flex flex-wrap items-end justify-between gap-x-8 gap-y-4 md:mt-28">
-        <Link href="/" aria-label={`${site.name}, home`} className="block w-40 md:w-56"><Logo className="block w-full" /></Link>
+        <Link href="/" aria-label={`${site.name}, home`} className="block w-(--footer-logo-w)"><Logo className="block w-full" /></Link>
         <div className="flex flex-wrap items-center gap-x-8 gap-y-1">
           <CurrencySelect id="currency-footer" />
           <button type="button" className="draw py-2" onClick={reopenConsent}>Cookie settings</button>

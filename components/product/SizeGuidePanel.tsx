@@ -10,12 +10,12 @@ export function SizeGuidePanel({ guide, title, open, onClose }: { guide: SizeGui
   const [unit, setUnit] = useState<(typeof UNITS)[number]>("cm");
   const show = (cm: number) => (unit === "cm" ? String(cm) : (Math.round((cm / 2.54) * 2) / 2).toString());
   return (
-    <Modal open={open} onClose={onClose} label="Size guide" variant="right" className="w-full overflow-y-auto md:w-[max(40vw,480px)]">
-      <div className="px-gutter flex h-(--header-h) items-center justify-between border-b border-line">
+    <Modal open={open} onClose={onClose} label="Size guide" variant="right" className="w-full overflow-y-auto md:w-(--panel-w)">
+      <div className="px-pad flex h-(--header-h) items-center justify-between border-b border-line">
         <h2 className="label font-sans">Size guide</h2>
         <button type="button" onClick={onClose} aria-label="Close size guide" className="-m-3 p-3"><CloseIcon /></button>
       </div>
-      <div className="px-gutter py-10">
+      <div className="px-pad py-10">
         <p className="font-display text-title">{title}</p>
         <div className="mt-8 flex items-baseline justify-between gap-4">
           <p className="text-muted">{guide.note}</p>

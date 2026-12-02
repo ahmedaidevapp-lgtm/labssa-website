@@ -22,12 +22,12 @@ export function Gallery({ images, title }: { images: ProductImage[]; title: stri
           <li key={img.src} className="w-full shrink-0 snap-center">
             <button
               type="button" onClick={() => setZoom(i)} aria-label={`Enlarge photo ${i + 1} of ${images.length}: ${img.alt}`}
-              className="relative block aspect-4/5 w-full -outline-offset-4 md:cursor-zoom-in"
+              className="relative block aspect-4/5 max-h-(--gallery-max-h) w-full -outline-offset-4 md:cursor-zoom-in"
             >
               <Image
                 src={img.src} alt={img.alt} fill quality={85} sizes="(min-width: 48rem) 60vw, 100vw"
                 {...(i === 0 ? { preload: true, fetchPriority: "high" as const } : {})}
-                className="object-cover"
+                className="frame-img"
               />
             </button>
           </li>

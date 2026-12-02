@@ -22,7 +22,7 @@ export default function AboutPage() {
       <h1 className="px-gutter max-w-[18ch] py-20 text-hero md:py-40">Few things, made with great care.</h1>
       <div className="space-y-24 md:space-y-40">
         {BLOCKS.map((b, i) => (
-          <section key={b.title} className="px-gutter grid items-center gap-x-(--gutter) gap-y-8 md:grid-cols-12">
+          <section key={b.title} className="px-gutter grid items-center gap-x-(--grid-gap) gap-y-8 md:grid-cols-12">
             <div className={`relative aspect-4/5 overflow-hidden md:col-span-6 ${i % 2 ? "md:order-2 md:col-start-7" : ""}`}>
               <Image src={b.image} alt={b.alt} fill sizes="(min-width: 48rem) 48vw, 92vw" className="object-cover"
                 {...(i === 0 ? { loading: "eager" as const } : {})} />

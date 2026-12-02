@@ -19,19 +19,19 @@ export function ProductCard({ product, sizes, eager, headingLevel: H = "h2" }: P
   return (
     <article>
       <Link href={`/products/${product.handle}`} className="group block">
-        <div className="relative aspect-4/5 overflow-hidden">
+        <div className="relative aspect-4/5 max-h-(--card-max-h) w-full overflow-hidden">
           {front && (
             <Image
               src={front.src} alt={front.alt} fill sizes={sizes} quality={85}
               {...(eager ? { loading: "eager" as const } : {})}
-              className={`object-cover transition-opacity duration-700 ease-quiet ${back ? "[@media(hover:hover)]:group-hover:opacity-0" : ""}`}
+              className={`frame-img transition-opacity duration-700 ease-quiet ${back ? "[@media(hover:hover)]:group-hover:opacity-0" : ""}`}
             />
           )}
           {back && (
             // Hidden until hover, so it is decorative for assistive tech and skipped on touch screens.
             <Image
               src={back.src} alt="" fill sizes={sizes} quality={85}
-              className="hidden object-cover opacity-0 transition-opacity duration-700 ease-quiet [@media(hover:hover)]:block [@media(hover:hover)]:group-hover:opacity-100"
+              className="frame-img hidden opacity-0 transition-opacity duration-700 ease-quiet [@media(hover:hover)]:block [@media(hover:hover)]:group-hover:opacity-100"
             />
           )}
         </div>
