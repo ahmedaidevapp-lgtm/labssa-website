@@ -30,17 +30,17 @@ export function HeaderRow({ children, slotRef }: { children?: ReactNode; slotRef
   return (
     <div className="px-gutter flex h-(--header-h) items-center justify-between">
       <div ref={slotRef} className="w-(--header-logo-w)" style={{ aspectRatio: "1 / var(--logo-ratio)" }}>{children}</div>
-      <nav aria-label="Main" className="flex items-center gap-6 md:gap-9">
+      <nav aria-label="Main" className="flex items-center gap-6 md:gap-8">
         {mainNav.map((l) => (
           <Link key={l.href} href={l.href} aria-current={pathname === l.href ? "page" : undefined}
-            className="label draw hidden aria-[current]:bg-size-[100%_1px] md:block">
+            className="label draw -my-2 hidden py-2 aria-[current]:bg-size-[100%_1px] md:block">
             {l.label}
           </Link>
         ))}
         <button type="button" className="label draw -my-2 py-2" onClick={() => openPanel("cart")} aria-haspopup="dialog">
           Cart ({count})
         </button>
-        <button type="button" className="-m-2.5 p-2.5 md:hidden" onClick={() => openPanel("menu")} aria-label="Open menu" aria-haspopup="dialog">
+        <button type="button" className="-m-3 p-3 md:hidden" onClick={() => openPanel("menu")} aria-label="Open menu" aria-haspopup="dialog">
           <MenuIcon />
         </button>
       </nav>

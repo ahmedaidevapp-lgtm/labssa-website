@@ -41,7 +41,7 @@ export function CartDrawer() {
         <>
           <ul className="px-pad flex-1 overflow-y-auto overscroll-contain">
             {lines.map((l) => (
-              <li key={l.id} className="grid grid-cols-[6.5rem_1fr] gap-5 border-b border-line py-6 last:border-0 md:grid-cols-[9rem_1fr] md:gap-8">
+              <li key={l.id} className="grid grid-cols-[6.5rem_1fr] gap-6 border-b border-line py-6 last:border-0 md:grid-cols-[9rem_1fr] md:gap-8">
                 <Link href={`/products/${l.handle}`} onClick={closePanel} className="relative block aspect-4/5" tabIndex={-1} aria-hidden="true">
                   <Image src={l.image.src} alt="" fill sizes="(min-width: 48rem) 9rem, 6.5rem" className="frame-img" />
                 </Link>
@@ -53,7 +53,7 @@ export function CartDrawer() {
                     <p className="text-small tabular-nums">{formatMoney(l.unitPrice, cart!.currency)}</p>
                   </div>
                   <p className="mt-1 text-small text-muted">{[l.color, l.size].filter(Boolean).join(", ")}</p>
-                  <div className="mt-auto flex items-center justify-between pt-5">
+                  <div className="mt-auto flex items-center justify-between pt-6">
                     <div className="-ml-3 flex items-center" role="group" aria-label={`Quantity of ${l.title}, size ${l.size}`}>
                       <button type="button" className="size-10 disabled:opacity-40" disabled={l.quantity <= 1}
                         aria-disabled={pending} aria-label="Decrease quantity" onClick={() => !pending && change(l.id, l.quantity - 1)}>−</button>
@@ -68,7 +68,7 @@ export function CartDrawer() {
               </li>
             ))}
           </ul>
-          <div className="px-pad shrink-0 border-t border-line pt-5 pb-[max(var(--gutter),env(safe-area-inset-bottom))]">
+          <div className="px-pad shrink-0 border-t border-line pt-6 pb-[max(var(--pad),env(safe-area-inset-bottom))]">
             <div className="flex items-baseline justify-between">
               <span className="label">Subtotal</span>
               <span className={`text-body tabular-nums transition-opacity duration-500 ${pending ? "opacity-50" : ""}`}>
@@ -77,7 +77,7 @@ export function CartDrawer() {
             </div>
             <p className="mt-1 text-small text-muted">Shipping and taxes calculated at checkout</p>
             {/* Shopify's hosted checkout: a normal navigation, the site never handles card data. */}
-            <a href={cart!.checkoutUrl} className="label mt-5 block border border-ink py-4.5 text-center transition-opacity duration-500 hover:opacity-60">
+            <a href={cart!.checkoutUrl} className="label btn mt-6 border border-ink transition-opacity duration-500 hover:opacity-60">
               Checkout
             </a>
           </div>

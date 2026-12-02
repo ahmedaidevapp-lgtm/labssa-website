@@ -40,14 +40,14 @@ export function BuyBox({ product }: { product: Product }) {
   return (
     <>
       {soldOut ? (
-        <div className="mt-10">
+        <div className="mt-8">
           <p className="label mb-2">Sold out — notify me</p>
           <EmailForm id="notify-product" action={notifyMe} label="Email address"
             submitLabel={`Notify me when ${product.title} is back`} hidden={{ handle: product.handle }} />
         </div>
       ) : (
         <>
-          <fieldset ref={sizes} className="mt-10">
+          <fieldset ref={sizes} className="mt-8">
             <legend className="sr-only">Size</legend>
             <div className="mb-3 flex items-baseline justify-between">
               <span className="label" aria-hidden="true">Size</span>
@@ -66,13 +66,13 @@ export function BuyBox({ product }: { product: Product }) {
           </fieldset>
           <button
             ref={button} type="button" onClick={submit} disabled={!variantId} aria-disabled={!variantId || pending}
-            className="label mt-4 w-full border border-ink bg-ink py-4.5 text-bg transition-opacity duration-500 hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-40"
+            className="label btn mt-6 w-full border border-ink bg-ink text-bg transition-opacity duration-500 hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-40"
           >
             {variantId ? "Add to bag" : "Select a size"}
           </button>
-          <p role="status" className="min-h-6 pt-2 text-small">{error}</p>
+          <p role="status" className="min-h-12 pt-2 text-small">{error}</p>
           <div
-            className={`fixed inset-x-0 z-30 flex items-center gap-5 border-t border-line bg-bg pl-(--gutter) transition-[transform,opacity,visibility] duration-500 ease-quiet md:hidden ${bar ? "" : "invisible translate-y-full opacity-0"}`}
+            className={`fixed inset-x-0 z-30 flex items-center gap-6 border-t border-line bg-bg pl-(--gutter) transition-[transform,opacity,visibility] duration-500 ease-quiet md:hidden ${bar ? "" : "invisible translate-y-full opacity-0"}`}
             style={{ bottom: "var(--banner-h)" }}
           >
             <div className="min-w-0 flex-1 pb-[env(safe-area-inset-bottom)]">
@@ -86,11 +86,11 @@ export function BuyBox({ product }: { product: Product }) {
         </>
       )}
 
-      <div className="mt-8 border-t border-line">
+      <div className={`border-t border-line ${soldOut ? "mt-12" : ""}`}>
         <Row title="Description" open><p>{product.description}</p></Row>
         {product.materials.length > 0 && (
           <Row title="Materials & Composition">
-            <dl className="grid grid-cols-[7.5rem_1fr] gap-y-1.5">
+            <dl className="grid grid-cols-[7.5rem_1fr] gap-y-2">
               {product.materials.map((m) => (
                 <div key={m.label} className="contents"><dt className="text-muted">{m.label}</dt><dd>{m.value}</dd></div>
               ))}
@@ -122,11 +122,11 @@ export function BuyBox({ product }: { product: Product }) {
 function Row({ title, open, children }: { title: string; open?: boolean; children: ReactNode }) {
   return (
     <details name="product-info" open={open} className="group border-b border-line">
-      <summary className="flex list-none items-center justify-between py-4.5">
+      <summary className="flex list-none items-center justify-between py-4">
         <h2 className="label font-sans">{title}</h2>
         <span aria-hidden="true" className="relative size-2.5 before:absolute before:inset-x-0 before:top-1/2 before:h-px before:bg-ink after:absolute after:inset-y-0 after:left-1/2 after:w-px after:bg-ink after:transition-transform after:duration-500 group-open:after:scale-y-0" />
       </summary>
-      <div className="reveal max-w-(--measure) pb-7 pr-8 text-small">{children}</div>
+      <div className="reveal max-w-(--measure) pb-6 pr-8 text-small">{children}</div>
     </details>
   );
 }

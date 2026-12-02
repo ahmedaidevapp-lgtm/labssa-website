@@ -15,7 +15,7 @@ export function SizeGuidePanel({ guide, title, open, onClose }: { guide: SizeGui
         <h2 className="label font-sans">Size guide</h2>
         <button type="button" onClick={onClose} aria-label="Close size guide" className="-m-3 p-3"><CloseIcon /></button>
       </div>
-      <div className="px-pad py-10 text-small">
+      <div className="px-pad py-12 text-small">
         <p className="font-display text-h1">{title}</p>
         <div className="mt-8 flex items-baseline justify-between gap-4">
           <p className="text-muted">{guide.note}</p>

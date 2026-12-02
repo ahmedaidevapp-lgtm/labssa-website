@@ -18,9 +18,9 @@ const BLOCKS = [
 
 export default function AboutPage() {
   return (
-    <div className="pt-header pb-32">
-      <h1 className="px-gutter max-w-[18ch] py-20 text-display md:py-40">Few things, made with great care.</h1>
-      <div className="space-y-24 md:space-y-40">
+    <div className="pt-header pb-(--section)">
+      <div className="px-gutter py-(--section)"><h1 className="max-w-[18ch] text-display">Few things, made with great care.</h1></div>
+      <div className="space-y-(--section)">
         {BLOCKS.map((b, i) => (
           <section key={b.title} className="px-gutter grid items-center gap-x-(--grid-gap) gap-y-8 md:grid-cols-12">
             <div className={`relative aspect-4/5 overflow-hidden md:col-span-6 ${i % 2 ? "md:order-2 md:col-start-7" : ""}`}>

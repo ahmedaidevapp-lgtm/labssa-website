@@ -2,7 +2,7 @@
 import { startTransition, useActionState } from "react";
 import { sendMessage } from "@/app/actions";
 
-const field = "mt-1 w-full border-b border-ink bg-transparent py-2.5 text-base focus-visible:shadow-[0_1px_0_0_var(--color-ink)] focus-visible:outline-none md:text-small";
+const field = "mt-1 w-full border-b border-ink bg-transparent py-3 text-base focus-visible:shadow-[0_1px_0_0_var(--color-ink)] focus-visible:outline-none md:text-small";
 
 export function ContactForm() {
   const [state, submit, pending] = useActionState(sendMessage, { status: "idle" });
@@ -22,8 +22,10 @@ export function ContactForm() {
       <div><label htmlFor="c-name" className="label">Name</label><input id="c-name" name="name" required maxLength={120} autoComplete="name" className={field} /></div>
       <div><label htmlFor="c-email" className="label">Email</label><input id="c-email" name="email" type="email" required autoComplete="email" className={field} /></div>
       <div><label htmlFor="c-message" className="label">Message</label><textarea id="c-message" name="message" required maxLength={5000} rows={5} className={`${field} resize-none`} /></div>
-      <p role="alert" className="min-h-6 text-small">{state.status === "error" ? state.message : ""}</p>
-      <button type="submit" disabled={pending} className="label border border-ink px-12 py-4.5 transition-opacity duration-500 hover:opacity-60 disabled:opacity-40">Send</button>
+      <div>
+        <button type="submit" disabled={pending} className="label btn border border-ink transition-opacity duration-500 hover:opacity-60 disabled:opacity-40">Send</button>
+        <p role="alert" className="mt-4 min-h-6 text-small">{state.status === "error" ? state.message : ""}</p>
+      </div>
     </form>
   );
 }

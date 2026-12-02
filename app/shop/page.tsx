@@ -7,8 +7,8 @@ export const metadata = pageMetadata("Shop", "The first LABSSA collection: two p
 export default async function ShopPage() {
   const products = await commerce.getProducts();
   return (
-    <div className="pt-header pb-32">
-      <h1 className="label px-gutter py-8 font-sans md:py-10">Collection 01</h1>
+    <div className="pt-header pb-(--section)">
+      <h1 className="label px-gutter py-8 font-sans md:py-12">Collection 01</h1>
       <ProductPair products={products} eager />
     </div>
   );

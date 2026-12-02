@@ -43,6 +43,6 @@ npm run build && npm start
 - [ ] Newsletter, notify-me and contact delivery (TODOs in `app/actions.ts`). Until then they work in mock mode only;
       in Shopify mode they tell the visitor to write by email rather than losing the message
 - [ ] `NEXT_PUBLIC_SITE_URL`
-- [ ] Choose cream or white, then delete `components/ui/BgToggle.tsx`
+- [ ] Choose cream or white, then delete `components/ui/BgToggle.tsx` and `components/ui/GridOverlay.tsx` (dev-only 12-column grid, key G)
 - [ ] Choose a font pairing on `/dev/type` (dev server, or a build with `LABSSA_DEV_PAGES=1`), apply it in `lib/fonts.ts` and `--font-display` / `--font-sans`, then delete `app/dev/` and `lib/fonts.dev.ts`
 - [ ] Swipe through the hero on a real iPhone

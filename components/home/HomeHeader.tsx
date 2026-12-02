@@ -92,7 +92,7 @@ export function HomeHeader() {
         style={{
           left: "var(--gutter)",
           // svh keeps the resting spot still while mobile browser toolbars collapse.
-          top: "calc(100svh - var(--gutter) - var(--banner-h) - var(--hero-row) - var(--hero-logo-w) * var(--logo-ratio))",
+          top: "calc(100svh - var(--pad) - var(--banner-h) - var(--hero-row) - var(--hero-logo-w) * var(--logo-ratio))",
           transformOrigin: "0 0", x, y, scale, color, opacity: logoOpacity,
         }}
       >

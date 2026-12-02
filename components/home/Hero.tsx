@@ -112,7 +112,7 @@ export function Hero({ children }: { children: ReactNode }) {
             </button>
             <div
               className="absolute inset-x-(--gutter) flex items-end justify-between md:block"
-              style={{ bottom: "calc(var(--gutter) + var(--banner-h))" }}
+              style={{ bottom: "calc(var(--pad) + var(--banner-h))" }}
             >
               <button
                 type="button" onClick={toggle} aria-label={playing ? "Pause video" : "Play video"}

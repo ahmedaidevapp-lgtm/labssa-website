@@ -61,6 +61,10 @@
   --gutter: max(var(--pad), (100vw - var(--container-max)) / 2 + var(--pad));
   /* Space between grid columns (never the outer gutter, which widens on big screens). */
   --grid-gap: var(--pad);
+  /* SPACING: one 4px scale (Tailwind units 1 2 3 4 6 8 12 16 24 32 = 4 8 12 16 24 32 48 64 96 128).
+     Side padding (--pad) is the only exception, as specified: 20 / 32 / 48.
+     Space between sections: 64 phone, 96 tablet, 128 desktop. */
+  --section: 64px;
   /* Running text: about 64 characters per line, at whatever size the text is set. */
   --measure: 32em;
 
@@ -70,6 +74,7 @@
   --logo-ratio: 0.2814; /* height / width of the wordmark */
   --hero-logo-w: 75vw;
   --icon: 20px; /* menu, close, arrows */
+  --control-h: 48px; /* every button, wherever it appears */
   --panel-w: 480px; /* cart drawer, size guide */
 
   /* Product photo frames: transparent cut-outs, contained (never cropped), with breathing room. */
@@ -77,7 +82,7 @@
   /* Cards: tall enough to feel important, short enough that image + name + price fit on screen. */
   --card-max-h: max(320px, 100svh - var(--header-h) - 176px);
   /* Product page photos: the whole garment fits on screen without scrolling. */
-  --gallery-max-h: min(85svh, 100svh - var(--header-h) - 48px);
+  --gallery-max-h: min(85svh, 100svh - var(--header-h) - 96px); /* 48 above + 48 below */
 
   --banner-h: 0px;
   /* Mobile: the pause / shop row sits below the logo. Desktop: they share one baseline. */
@@ -89,6 +94,7 @@
     --fs-small: 0.875rem;
     --fs-label: 0.75rem;
     --pad: 32px;
+    --section: 96px;
     --header-h: 64px;
     --header-logo-w: 108px;
     --footer-logo-w: 160px;
@@ -97,7 +103,7 @@
   }
 }
 @media (min-width: 64rem) {
-  :root { --pad: 48px; }
+  :root { --pad: 48px; --section: 128px; }
 }
 /* Space reserved while the consent banner is open, set before first paint so nothing jumps. */
 html[data-consent="pending"] { --banner-h: 108px; }
@@ -126,6 +132,8 @@ html[data-bg="alt"] { --color-bg: var(--color-bg-alt); }
 /* Inside side panels (cart, size guide): plain padding, never the widening page gutter. */
 @utility px-pad { padding-inline: var(--pad); }
 @utility pt-header { padding-top: var(--header-h); }
+/* One button size site-wide: text centred in a fixed height, never sized by padding. */
+@utility btn { display: flex; align-items: center; justify-content: center; height: var(--control-h); padding-inline: 48px; }
 /* A product photo inside its frame: whole garment, centred, consistent breathing room. */
 @utility frame-img { object-fit: contain; padding: var(--frame-pad); }
 
