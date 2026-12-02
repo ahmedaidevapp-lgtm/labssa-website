@@ -5,7 +5,7 @@ export const PLACEHOLDER = "[PLACEHOLDER — replace before launch]";
 export function Prose({ title, sections }: { title: string; sections: { heading: string; body: ReactNode }[] }) {
   return (
     <div className="pt-header px-gutter pb-32">
-      <h1 className="py-14 text-hero md:py-24">{title}</h1>
+      <h1 className="py-14 text-h1 md:py-24">{title}</h1>
       <p className="label mb-10 md:ml-[33.333%]">{PLACEHOLDER}</p>
       <div className="border-t border-line">
         {sections.map((s) => (

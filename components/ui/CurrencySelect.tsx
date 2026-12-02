@@ -8,7 +8,7 @@ export function CurrencySelect({ id }: { id: string }) {
       <label htmlFor={id} className="sr-only">Country and currency</label>
       <select
         id={id} value={region} onChange={(e) => changeRegion(e.target.value === "EU" ? "EU" : "US")}
-        className="cursor-pointer appearance-none bg-transparent py-2 pr-5 text-ui text-ink"
+        className="cursor-pointer appearance-none bg-transparent py-2 pr-5 text-small text-ink"
       >
         <option value="US">USD (United States)</option>
         <option value="EU">EUR (Europe)</option>

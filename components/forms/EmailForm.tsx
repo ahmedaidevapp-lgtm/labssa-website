@@ -14,7 +14,7 @@ type Props = {
 /** One-line email capture with an underline input (newsletter, notify me). */
 export function EmailForm({ id, action, label, submitLabel, hidden }: Props) {
   const [state, submit, pending] = useActionState(action, { status: "idle" });
-  if (state.status === "ok") return <p role="status" className="py-2.5 text-ui">{state.message}</p>;
+  if (state.status === "ok") return <p role="status" className="py-2.5 text-small">{state.message}</p>;
   return (
     <form action={submit} noValidate>
       {hidden && Object.entries(hidden).map(([k, v]) => <input key={k} type="hidden" name={k} value={v} />)}
@@ -23,13 +23,13 @@ export function EmailForm({ id, action, label, submitLabel, hidden }: Props) {
         <input
           id={id} name="email" type="email" autoComplete="email" placeholder={label} required
           aria-invalid={state.status === "error"} aria-describedby={`${id}-msg`}
-          className="min-w-0 flex-1 bg-transparent py-2.5 text-base placeholder:text-muted focus-visible:outline-none md:text-ui"
+          className="min-w-0 flex-1 bg-transparent py-2.5 text-base placeholder:text-muted focus-visible:outline-none md:text-small"
         />
         <button type="submit" disabled={pending} aria-label={submitLabel} className="p-2.5 pr-0 transition-opacity duration-500 disabled:opacity-40">
           <ArrowIcon />
         </button>
       </div>
-      <p id={`${id}-msg`} role="status" className="min-h-6 pt-1.5 text-label">{state.status === "error" ? state.message : ""}</p>
+      <p id={`${id}-msg`} role="status" className="min-h-6 pt-1.5 text-small">{state.status === "error" ? state.message : ""}</p>
     </form>
   );
 }

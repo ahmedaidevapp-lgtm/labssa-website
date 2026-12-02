@@ -9,7 +9,7 @@ import { reopenConsent } from "./consent";
 
 export function Footer() {
   return (
-    <footer className="px-gutter border-t border-line pt-16 md:pt-24" style={{ paddingBottom: "calc(var(--gutter) + var(--banner-h))" }}>
+    <footer className="px-gutter text-small border-t border-line pt-16 md:pt-24" style={{ paddingBottom: "calc(var(--gutter) + var(--banner-h))" }}>
       <div className="grid gap-14 md:grid-cols-12 md:gap-8">
         <div className="md:col-span-5 lg:col-span-4">
           <h2 className="label mb-4 font-sans">Newsletter</h2>

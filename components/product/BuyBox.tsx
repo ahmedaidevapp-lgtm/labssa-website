@@ -58,7 +58,7 @@ export function BuyBox({ product }: { product: Product }) {
                 <label key={s.variantId} className={`relative -ml-px flex h-12 flex-1 items-center justify-center border border-line-strong transition-colors duration-500 first:ml-0 has-checked:z-10 has-checked:border-ink has-checked:shadow-[inset_0_0_0_1px_var(--color-ink)] has-focus-visible:z-20 has-focus-visible:outline has-focus-visible:outline-offset-4 ${s.available ? "cursor-pointer hover:border-ink hover:z-10" : "cursor-not-allowed text-muted"}`}>
                   <input type="radio" name="size" value={s.variantId} className="absolute size-full cursor-[inherit] opacity-0"
                     checked={variantId === s.variantId} disabled={!s.available} onChange={() => setVariantId(s.variantId)} />
-                  <span className={s.available ? "" : "line-through"}>{s.label}</span>
+                  <span className={`label ${s.available ? "" : "line-through"}`}>{s.label}</span>
                   {!s.available && <span className="sr-only">, sold out</span>}
                 </label>
               ))}
@@ -70,14 +70,14 @@ export function BuyBox({ product }: { product: Product }) {
           >
             {variantId ? "Add to bag" : "Select a size"}
           </button>
-          <p role="status" className="min-h-6 pt-2">{error}</p>
+          <p role="status" className="min-h-6 pt-2 text-small">{error}</p>
           <div
             className={`fixed inset-x-0 z-30 flex items-center gap-5 border-t border-line bg-bg pl-(--gutter) transition-[transform,opacity,visibility] duration-500 ease-quiet md:hidden ${bar ? "" : "invisible translate-y-full opacity-0"}`}
             style={{ bottom: "var(--banner-h)" }}
           >
             <div className="min-w-0 flex-1 pb-[env(safe-area-inset-bottom)]">
               <p className="truncate">{product.title}</p>
-              <p className="text-muted"><Price usd={product.priceUSD} eur={product.priceEUR} /></p>
+              <p className="text-small text-muted"><Price usd={product.priceUSD} eur={product.priceEUR} /></p>
             </div>
             <button type="button" onClick={barAction} aria-disabled={pending} className="label self-stretch bg-ink px-8 py-6 pb-[calc(1.5rem+env(safe-area-inset-bottom))] text-bg">
               {variantId ? "Add to bag" : "Select a size"}
@@ -126,7 +126,7 @@ function Row({ title, open, children }: { title: string; open?: boolean; childre
         <h2 className="label font-sans">{title}</h2>
         <span aria-hidden="true" className="relative size-2.5 before:absolute before:inset-x-0 before:top-1/2 before:h-px before:bg-ink after:absolute after:inset-y-0 after:left-1/2 after:w-px after:bg-ink after:transition-transform after:duration-500 group-open:after:scale-y-0" />
       </summary>
-      <div className="reveal max-w-(--measure) pb-7 pr-8">{children}</div>
+      <div className="reveal max-w-(--measure) pb-7 pr-8 text-small">{children}</div>
     </details>
   );
 }

@@ -37,8 +37,8 @@ export function ProductCard({ product, sizes, eager, headingLevel: H = "h2" }: P
         </div>
         <div className="grid grid-cols-[2.5rem_1fr_auto] items-baseline gap-x-2 pt-4">
           <span className="label tabular-nums">{product.number}</span>
-          <H className="text-statement">{product.title}</H>
-          <p className="text-ui">{soldOut ? "Sold out" : <Price usd={product.priceUSD} eur={product.priceEUR} />}</p>
+          <H className="text-h2">{product.title}</H>
+          <p className="text-small">{soldOut ? "Sold out" : <Price usd={product.priceUSD} eur={product.priceEUR} />}</p>
         </div>
       </Link>
       {soldOut && (

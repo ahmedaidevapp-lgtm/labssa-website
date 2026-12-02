@@ -4,8 +4,8 @@ import { formatMoney } from "@/lib/money";
 export function Price({ usd, eur }: { usd: number; eur: number }) {
   return (
     <>
-      <span className="cur-USD">{formatMoney(usd, "USD")}</span>
-      <span className="cur-EUR">{formatMoney(eur, "EUR")}</span>
+      <span className="cur-USD tabular-nums">{formatMoney(usd, "USD")}</span>
+      <span className="cur-EUR tabular-nums">{formatMoney(eur, "EUR")}</span>
     </>
   );
 }

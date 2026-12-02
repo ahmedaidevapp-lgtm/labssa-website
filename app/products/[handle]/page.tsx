@@ -52,8 +52,8 @@ export default async function ProductPage({ params }: Params) {
         <div className="px-gutter pb-20 pt-8 md:px-0 md:pt-0">
           <div className="md:sticky md:top-(--header-h) md:py-12">
             <p className="label tabular-nums">{product.number}</p>
-            <h1 className="mt-3 text-title">{product.title}</h1>
-            <p className="mt-4"><Price usd={product.priceUSD} eur={product.priceEUR} /></p>
+            <h1 className="mt-3 text-h1">{product.title}</h1>
+            <p className="mt-4 text-small"><Price usd={product.priceUSD} eur={product.priceEUR} /></p>
             {product.shortDescription && <p className="mt-6 max-w-(--measure)">{product.shortDescription}</p>}
             {product.color && <p className="mt-6">Color — {product.color}</p>}
             <BuyBox key={product.handle} product={product} />

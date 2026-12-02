@@ -19,7 +19,7 @@ const BLOCKS = [
 export default function AboutPage() {
   return (
     <div className="pt-header pb-32">
-      <h1 className="px-gutter max-w-[18ch] py-20 text-hero md:py-40">Few things, made with great care.</h1>
+      <h1 className="px-gutter max-w-[18ch] py-20 text-display md:py-40">Few things, made with great care.</h1>
       <div className="space-y-24 md:space-y-40">
         {BLOCKS.map((b, i) => (
           <section key={b.title} className="px-gutter grid items-center gap-x-(--grid-gap) gap-y-8 md:grid-cols-12">
@@ -27,9 +27,9 @@ export default function AboutPage() {
               <Image src={b.image} alt={b.alt} fill sizes="(min-width: 48rem) 48vw, 92vw" className="object-cover"
                 {...(i === 0 ? { loading: "eager" as const } : {})} />
             </div>
-            <div className={`md:col-span-4 ${i % 2 ? "md:col-start-2" : "md:col-start-8"}`}>
+            <div className={`md:col-span-5 ${i % 2 ? "md:col-start-1" : "md:col-start-8"}`}>
               <h2 className="label font-sans">{b.title}</h2>
-              <p className="mt-6 font-display text-statement">{b.text}</p>
+              <p className="mt-6 font-display text-h2">{b.text}</p>
             </div>
           </section>
         ))}

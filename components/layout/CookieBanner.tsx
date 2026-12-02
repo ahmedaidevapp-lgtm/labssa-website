@@ -6,7 +6,7 @@ import { setConsent } from "./consent";
 export function CookieBanner() {
   return (
     <section aria-label="Cookie consent" className="consent fixed inset-x-0 bottom-0 z-[60] box-content h-(--banner-h) border-t border-line bg-bg pb-[env(safe-area-inset-bottom)]">
-      <div className="px-gutter flex h-full flex-col justify-center gap-1 md:flex-row md:items-center md:justify-between md:gap-8">
+      <div className="px-gutter flex h-full text-small flex-col justify-center gap-1 md:flex-row md:items-center md:justify-between md:gap-8">
         <p>
           We use essential cookies, and analytics only if you agree.{" "}
           <Link href="/privacy" className="drawn">Privacy</Link>
