@@ -19,7 +19,6 @@
 
   /* Swap the display face for a licensed font here (and in lib/fonts.ts). */
   --font-display: var(--face-display), "Bodoni 72", Didot, serif;
-  --display-opsz: 24; /* optical size: lower = sturdier hairlines, tuned to match the wordmark */
   --font-sans: var(--face-sans), system-ui, sans-serif;
 
   /* TYPE SCALE: six steps, nothing else. Serif (display, h1, h2) only at 20px and up.
@@ -50,6 +49,7 @@
    SCALE TOKENS: layout sizes. Nothing here grows past the 1440px container.
    ──────────────────────────────────────────────────────────────────────────── */
 :root {
+  --display-weight: 400;
   --fs-body: 0.9375rem;
   --fs-small: 0.8125rem;
   --fs-label: 0.6875rem;
@@ -109,8 +109,10 @@ html[data-bg="alt"] { --color-bg: var(--color-bg-alt); }
 @layer base {
   html { scroll-padding-top: calc(var(--header-h) + 16px); background: var(--color-bg); color: var(--color-ink); -webkit-text-size-adjust: 100%; }
   body { font-family: var(--font-sans); font-size: var(--text-body); line-height: 1.6; font-weight: 400; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
-  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; text-wrap: balance; }
-  h1, h2, h3, .font-display { font-variation-settings: "opsz" var(--display-opsz); }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+  /* Serif: large sizes only (20px+). Optical sizing follows the rendered size, so hairlines stay
+     right at every step. The weight is a token so a pairing can use 500 (never bold). */
+  :where(h1, h2, h3):not(.font-sans), .font-display { font-weight: var(--display-weight); font-optical-sizing: auto; }
   p { text-wrap: pretty; }
   button, a, summary, label { touch-action: manipulation; }
   button:not(:disabled), summary { cursor: pointer; }

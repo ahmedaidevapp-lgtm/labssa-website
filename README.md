@@ -44,4 +44,5 @@ npm run build && npm start
       in Shopify mode they tell the visitor to write by email rather than losing the message
 - [ ] `NEXT_PUBLIC_SITE_URL`
 - [ ] Choose cream or white, then delete `components/ui/BgToggle.tsx`
+- [ ] Choose a font pairing on `/dev/type` (dev server, or a build with `LABSSA_DEV_PAGES=1`), apply it in `lib/fonts.ts` and `--font-display` / `--font-sans`, then delete `app/dev/` and `lib/fonts.dev.ts`
 - [ ] Swipe through the hero on a real iPhone
