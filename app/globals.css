@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+/* ────────────────────────────────────────────────────────────────────────────
+   DESIGN TOKENS: the only place colors, fonts and type sizes are defined.
+   ──────────────────────────────────────────────────────────────────────────── */
+@theme static {
+  --color-*: initial;
+  --color-brand-red: #E14546; /* hero logo only */
+  --color-ink: #111111;
+  --color-bg-cream: #F5F0E6; /* option A */
+  --color-bg-alt: #FFFFFF; /* option B */
+  --color-bg: var(--color-bg-cream); /* ← change this one line to switch the site */
+  --color-line: rgba(17, 17, 17, 0.12); /* hairlines */
+  --color-line-strong: rgba(17, 17, 17, 0.5); /* control outlines (3:1 contrast) */
+  --color-muted: rgba(17, 17, 17, 0.66);
+  --color-on-video: #F5F0E6;
+  --color-scrim: rgba(17, 17, 17, 0.36);
+  --color-video-shade: rgba(17, 17, 17, 0.6);
+
+  /* Swap the display face for a licensed font here (and in lib/fonts.ts). */
+  --font-display: var(--face-display), "Bodoni 72", Didot, serif;
+  --display-opsz: 24; /* optical size: lower = sturdier hairlines, tuned to match the wordmark */
+  --font-sans: var(--face-sans), system-ui, sans-serif;
+
+  /* Large and confident … */
+  --text-hero: clamp(2.75rem, 7.2vw, 7rem);
+  --text-hero--line-height: 1;
+  --text-hero--letter-spacing: -0.02em;
+  --text-title: clamp(2.25rem, 4.2vw, 4rem);
+  --text-title--line-height: 1.04;
+  --text-title--letter-spacing: -0.015em;
+  --text-statement: clamp(1.75rem, 3.1vw, 3rem);
+  --text-statement--line-height: 1.18;
+  --text-statement--letter-spacing: -0.01em;
+  /* … small and precise. */
+  --text-ui: 0.8125rem;
+  --text-ui--line-height: 1.6;
+  --text-label: 0.6875rem;
+  --text-label--line-height: 1.4;
+  --text-label--letter-spacing: 0.04em;
+
+  --ease-quiet: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --breakpoint-xs: 24rem;
+}
+
+:root {
+  --gutter: 20px;
+  --header-h: 56px;
+  --header-logo-w: 92px;
+  --logo-ratio: 0.2814; /* height / width of the wordmark */
+  --hero-logo-w: 75vw;
+  --banner-h: 0px;
+  /* Mobile: the pause / shop row sits below the logo. Desktop: they share one baseline. */
+  --hero-row: 60px;
+}
+@media (min-width: 48rem) {
+  :root {
+    --gutter: 40px;
+    --header-h: 64px;
+    --header-logo-w: 108px;
+    --hero-logo-w: 40vw;
+    --hero-row: 0px;
+  }
+}
+/* Space reserved while the consent banner is open, set before first paint so nothing jumps. */
+html[data-consent="pending"] { --banner-h: 108px; }
+@media (min-width: 48rem) { html[data-consent="pending"] { --banner-h: 57px; } }
+
+/* Dev-only cream/white comparison (components/ui/BgToggle.tsx). */
+html[data-bg="alt"] { --color-bg: var(--color-bg-alt); }
+
+@layer base {
+  html { scroll-padding-top: calc(var(--header-h) + 16px); background: var(--color-bg); color: var(--color-ink); -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-sans); font-size: var(--text-ui); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 400; text-wrap: balance; }
+  h1, h2, h3, .font-display { font-variation-settings: "opsz" var(--display-opsz); }
+  p { text-wrap: pretty; }
+  button, a, summary, label { touch-action: manipulation; }
+  button:not(:disabled), summary { cursor: pointer; }
+  :focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+  ::selection { background: var(--color-ink); color: var(--color-bg); }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@utility label { font-size: var(--text-label); line-height: 1.4; letter-spacing: 0.04em; text-transform: uppercase; }
+@utility px-gutter { padding-inline: var(--gutter); }
+@utility pt-header { padding-top: var(--header-h); }
+
+/* Underline that draws in from the left on hover. */
+@utility draw {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  padding-bottom: 3px;
+  transition: background-size 500ms var(--ease-quiet);
+  &:hover, &:focus-visible { background-size: 100% 1px; }
+}
+/* The reverse: underlined at rest, retracts on hover. */
+@utility drawn {
+  background: linear-gradient(currentColor, currentColor) 100% 100% / 100% 1px no-repeat;
+  padding-bottom: 3px;
+  transition: background-size 500ms var(--ease-quiet);
+  &:hover { background-size: 0 1px; }
+}
+
+/* Both currencies are in the static HTML; an attribute set before paint picks one (no flash). */
+.cur-EUR { display: none; }
+html[data-currency="EUR"] .cur-EUR { display: inline; }
+html[data-currency="EUR"] .cur-USD { display: none; }
+
+.consent { display: none; }
+html[data-consent="pending"] .consent { display: block; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+details[open] > .reveal { animation: reveal 500ms var(--ease-quiet); }
+@keyframes reveal { from { opacity: 0; transform: translateY(-4px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-duration: 1ms !important; animation-duration: 1ms !important; scroll-behavior: auto !important; }
+}

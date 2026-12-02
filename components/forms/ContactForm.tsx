@@ -1,0 +1,29 @@
+"use client";
+import { startTransition, useActionState } from "react";
+import { sendMessage } from "@/app/actions";
+
+const field = "mt-1 w-full border-b border-ink bg-transparent py-2.5 text-base focus-visible:shadow-[0_1px_0_0_var(--color-ink)] focus-visible:outline-none md:text-ui";
+
+export function ContactForm() {
+  const [state, submit, pending] = useActionState(sendMessage, { status: "idle" });
+  if (state.status === "ok")
+    return <p role="status" className="font-display text-statement">Thank you. We’ll write back soon.</p>;
+  return (
+    <form
+      // onSubmit instead of action: React clears `action` forms after each submit, which would lose
+      // what was typed when there is an error to fix.
+      onSubmit={(e) => {
+        e.preventDefault();
+        const data = new FormData(e.currentTarget);
+        startTransition(() => submit(data));
+      }}
+      className="space-y-8"
+    >
+      <div><label htmlFor="c-name" className="label">Name</label><input id="c-name" name="name" required maxLength={120} autoComplete="name" className={field} /></div>
+      <div><label htmlFor="c-email" className="label">Email</label><input id="c-email" name="email" type="email" required autoComplete="email" className={field} /></div>
+      <div><label htmlFor="c-message" className="label">Message</label><textarea id="c-message" name="message" required maxLength={5000} rows={5} className={`${field} resize-none`} /></div>
+      <p role="alert" className="min-h-6">{state.status === "error" ? state.message : ""}</p>
+      <button type="submit" disabled={pending} className="label border border-ink px-12 py-4.5 transition-opacity duration-500 hover:opacity-60 disabled:opacity-40">Send</button>
+    </form>
+  );
+}

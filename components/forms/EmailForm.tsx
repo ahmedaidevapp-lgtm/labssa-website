@@ -1,0 +1,35 @@
+"use client";
+import { useActionState } from "react";
+import type { FormState } from "@/app/actions";
+import { ArrowIcon } from "@/components/ui/icons";
+
+type Props = {
+  id: string;
+  action: (s: FormState, d: FormData) => Promise<FormState>;
+  label: string;
+  submitLabel: string;
+  hidden?: Record<string, string>;
+};
+
+/** One-line email capture with an underline input (newsletter, notify me). */
+export function EmailForm({ id, action, label, submitLabel, hidden }: Props) {
+  const [state, submit, pending] = useActionState(action, { status: "idle" });
+  if (state.status === "ok") return <p role="status" className="py-2.5 text-ui">{state.message}</p>;
+  return (
+    <form action={submit} noValidate>
+      {hidden && Object.entries(hidden).map(([k, v]) => <input key={k} type="hidden" name={k} value={v} />)}
+      <div className="flex items-center border-b border-ink focus-within:shadow-[0_1px_0_0_var(--color-ink)]">
+        <label htmlFor={id} className="sr-only">{label}</label>
+        <input
+          id={id} name="email" type="email" autoComplete="email" placeholder={label} required
+          aria-invalid={state.status === "error"} aria-describedby={`${id}-msg`}
+          className="min-w-0 flex-1 bg-transparent py-2.5 text-base placeholder:text-muted focus-visible:outline-none md:text-ui"
+        />
+        <button type="submit" disabled={pending} aria-label={submitLabel} className="p-2.5 pr-0 transition-opacity duration-500 disabled:opacity-40">
+          <ArrowIcon />
+        </button>
+      </div>
+      <p id={`${id}-msg`} role="status" className="min-h-6 pt-1.5 text-label">{state.status === "error" ? state.message : ""}</p>
+    </form>
+  );
+}

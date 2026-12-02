@@ -1,0 +1,2842 @@
+{
+  "home@390": {
+    "landing": {
+      "logo": [
+        20,
+        15,
+        92,
+        26
+      ],
+      "slot": [
+        20,
+        15,
+        92,
+        26
+      ]
+    },
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 3215,
+    "headerLogo": {
+      "x": 20,
+      "y": 1535,
+      "w": 92,
+      "h": 26
+    },
+    "h1": null,
+    "mainLeft": {
+      "x": 20,
+      "y": 945,
+      "w": 350,
+      "h": 88
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 3073,
+      "w": 160,
+      "h": 45
+    },
+    "images": [
+      {
+        "alt": "",
+        "w": 390,
+        "h": 844,
+        "top": 675,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 350,
+        "h": 438,
+        "top": 1092,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 350,
+        "h": 438,
+        "top": 1092,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 350,
+        "h": 438,
+        "top": 1659,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 13px w400 lsnormal lh20.8px": {
+        "tag": "h1",
+        "sample": "LABSSA",
+        "lines": 0
+      },
+      "serif 44px w400 ls-0.88px lh44px": {
+        "tag": "h2",
+        "sample": "First collection.Two pieces.",
+        "lines": 2
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(0, 0, 0, 0)",
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": [
+      "source: "
+    ]
+  },
+  "shop@390": {
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 1894,
+    "headerLogo": {
+      "x": 20,
+      "y": 15,
+      "w": 92,
+      "h": 26
+    },
+    "h1": {
+      "text": "Collection 01",
+      "size": "11px",
+      "h": 79,
+      "w": 390
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 56,
+      "w": 390,
+      "h": 79
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 1751,
+      "w": 160,
+      "h": 45
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 350,
+        "h": 438,
+        "top": 135,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 350,
+        "h": 438,
+        "top": 135,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 350,
+        "h": 438,
+        "top": 702,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 350,
+        "h": 438,
+        "top": 702,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "product@390": {
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 2778,
+    "headerLogo": {
+      "x": 20,
+      "y": 15,
+      "w": 92,
+      "h": 26
+    },
+    "h1": {
+      "text": "The Knit Hoodie",
+      "size": "36px",
+      "h": 37,
+      "w": 350
+    },
+    "mainLeft": {
+      "x": 344,
+      "y": 516,
+      "w": 26,
+      "h": 15
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 2636,
+      "w": 160,
+      "h": 45
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 390,
+        "h": 488,
+        "top": 56,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory knit hoodie seen from th",
+        "w": 390,
+        "h": 488,
+        "top": 56,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 350,
+        "h": 438,
+        "top": 1635,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 350,
+        "h": 438,
+        "top": 1635,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 36px w400 ls-0.54px lh37.44px": {
+        "tag": "h1",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "h3",
+        "sample": "The Brushed Jacket",
+        "lines": 1
+      }
+    },
+    "radius": [
+      "input.absolute size-full cursor-[inherit] opac r=50%"
+    ],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgba(17, 17, 17, 0.5)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "about@390": {
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 3322,
+    "headerLogo": {
+      "x": 20,
+      "y": 15,
+      "w": 92,
+      "h": 26
+    },
+    "h1": {
+      "text": "Few things, made with great care.",
+      "size": "44px",
+      "h": 248,
+      "w": 390
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 56,
+      "w": 390,
+      "h": 248
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 3180,
+      "w": 160,
+      "h": 45
+    },
+    "images": [
+      {
+        "alt": "A train passing through a stat",
+        "w": 350,
+        "h": 438,
+        "top": 304,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a zip edged in b",
+        "w": 350,
+        "h": 438,
+        "top": 1140,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a brushed collar",
+        "w": 350,
+        "h": 438,
+        "top": 1976,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 44px w400 ls-0.88px lh44px": {
+        "tag": "h1",
+        "sample": "Few things, made with great care.",
+        "lines": 6
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "p",
+        "sample": "LABSSA begins with two pieces. Not a season, not a",
+        "lines": 7
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "contact@390": {
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 1593,
+    "headerLogo": {
+      "x": 20,
+      "y": 15,
+      "w": 92,
+      "h": 26
+    },
+    "h1": {
+      "text": "Contact",
+      "size": "44px",
+      "h": 100,
+      "w": 350
+    },
+    "mainLeft": {
+      "x": 20,
+      "y": 56,
+      "w": 350,
+      "h": 100
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 1450,
+      "w": 160,
+      "h": 45
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 44px w400 ls-0.88px lh44px": {
+        "tag": "h1",
+        "sample": "Contact",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "p",
+        "sample": "Questions about a piece, a size or an order. We re",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "faq@390": {
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 1706,
+    "headerLogo": {
+      "x": 20,
+      "y": 15,
+      "w": 92,
+      "h": 26
+    },
+    "h1": {
+      "text": "FAQ",
+      "size": "44px",
+      "h": 156,
+      "w": 350
+    },
+    "mainLeft": {
+      "x": 20,
+      "y": 56,
+      "w": 350,
+      "h": 156
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 1563,
+      "w": 160,
+      "h": 45
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 44px w400 ls-0.88px lh44px": {
+        "tag": "h1",
+        "sample": "FAQ",
+        "lines": 4
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Delivery est",
+        "lines": 3
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "privacy@390": {
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 1727,
+    "headerLogo": {
+      "x": 20,
+      "y": 15,
+      "w": 92,
+      "h": 26
+    },
+    "h1": {
+      "text": "Privacy Policy",
+      "size": "44px",
+      "h": 156,
+      "w": 350
+    },
+    "mainLeft": {
+      "x": 20,
+      "y": 56,
+      "w": 350,
+      "h": 156
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 1584,
+      "w": 160,
+      "h": 45
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 44px w400 ls-0.88px lh44px": {
+        "tag": "h1",
+        "sample": "Privacy Policy",
+        "lines": 4
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Legal entity",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "404@390": {
+    "vw": 390,
+    "overflowX": false,
+    "pageHeight": 1421,
+    "headerLogo": {
+      "x": 20,
+      "y": 15,
+      "w": 92,
+      "h": 26
+    },
+    "h1": {
+      "text": "This page isn’t part of the collection.",
+      "size": "44px",
+      "h": 132,
+      "w": 350
+    },
+    "mainLeft": {
+      "x": 20,
+      "y": 291,
+      "w": 350,
+      "h": 15
+    },
+    "footerLogo": {
+      "x": 20,
+      "y": 1279,
+      "w": 160,
+      "h": 45
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 44px w400 ls-0.88px lh44px": {
+        "tag": "h1",
+        "sample": "This page isn’t part of the collection.",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "home@768": {
+    "landing": {
+      "logo": [
+        40,
+        17,
+        108,
+        30
+      ],
+      "slot": [
+        40,
+        17,
+        108,
+        30
+      ]
+    },
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 2808,
+    "headerLogo": {
+      "x": 40,
+      "y": 1801,
+      "w": 108,
+      "h": 30
+    },
+    "h1": null,
+    "mainLeft": {
+      "x": 40,
+      "y": 1147,
+      "w": 688,
+      "h": 111
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 2705,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "",
+        "w": 768,
+        "h": 1024,
+        "top": 819,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 324,
+        "h": 405,
+        "top": 1350,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 324,
+        "h": 405,
+        "top": 1350,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 324,
+        "h": 405,
+        "top": 1350,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 13px w400 lsnormal lh20.8px": {
+        "tag": "h1",
+        "sample": "LABSSA",
+        "lines": 0
+      },
+      "serif 55.296px w400 ls-1.10592px lh55.296px": {
+        "tag": "h2",
+        "sample": "First collection.Two pieces.",
+        "lines": 2
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(0, 0, 0, 0)",
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": [
+      "source: "
+    ]
+  },
+  "shop@768": {
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 1220,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Collection 01",
+      "size": "11px",
+      "h": 95,
+      "w": 768
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 768,
+      "h": 95
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1117,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 324,
+        "h": 405,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 324,
+        "h": 405,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 324,
+        "h": 405,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 324,
+        "h": 405,
+        "top": 159,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "product@768": {
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 2875,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "The Knit Hoodie",
+      "size": "36px",
+      "h": 75,
+      "w": 227
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 2772,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 461,
+        "h": 576,
+        "top": 64,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory knit hoodie seen from th",
+        "w": 461,
+        "h": 576,
+        "top": 640,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 688,
+        "h": 860,
+        "top": 1392,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 688,
+        "h": 860,
+        "top": 1392,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 36px w400 ls-0.54px lh37.44px": {
+        "tag": "h1",
+        "sample": "The Knit Hoodie",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "h3",
+        "sample": "The Brushed Jacket",
+        "lines": 1
+      }
+    },
+    "radius": [
+      "input.absolute size-full cursor-[inherit] opac r=50%"
+    ],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgba(17, 17, 17, 0.5)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "about@768": {
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 2634,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Few things, made with great care.",
+      "size": "55.296px",
+      "h": 431,
+      "w": 617
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 617,
+      "h": 431
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 2531,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "A train passing through a stat",
+        "w": 324,
+        "h": 405,
+        "top": 495,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a zip edged in b",
+        "w": 324,
+        "h": 405,
+        "top": 1075,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a brushed collar",
+        "w": 324,
+        "h": 405,
+        "top": 1655,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 55.296px w400 ls-1.10592px lh55.296px": {
+        "tag": "h1",
+        "sample": "Few things, made with great care.",
+        "lines": 8
+      },
+      "serif 28px w400 ls-0.28px lh33.04px": {
+        "tag": "p",
+        "sample": "LABSSA begins with two pieces. Not a season, not a",
+        "lines": 11
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "contact@768": {
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 1243,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Contact",
+      "size": "55.296px",
+      "h": 151,
+      "w": 324
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 324,
+      "h": 151
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1140,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 55.296px w400 ls-1.10592px lh55.296px": {
+        "tag": "h1",
+        "sample": "Contact",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "p",
+        "sample": "Questions about a piece, a size or an order. We re",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "faq@768": {
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 1554,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "FAQ",
+      "size": "55.296px",
+      "h": 247,
+      "w": 688
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 688,
+      "h": 247
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1451,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 55.296px w400 ls-1.10592px lh55.296px": {
+        "tag": "h1",
+        "sample": "FAQ",
+        "lines": 4
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Delivery est",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "privacy@768": {
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 1575,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Privacy Policy",
+      "size": "55.296px",
+      "h": 247,
+      "w": 688
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 688,
+      "h": 247
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1472,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 55.296px w400 ls-1.10592px lh55.296px": {
+        "tag": "h1",
+        "sample": "Privacy Policy",
+        "lines": 4
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Legal entity",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "404@768": {
+    "vw": 768,
+    "overflowX": false,
+    "pageHeight": 1469,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "This page isn’t part of the collection.",
+      "size": "55.296px",
+      "h": 111,
+      "w": 480
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 396,
+      "w": 688,
+      "h": 15
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1366,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 55.296px w400 ls-1.10592px lh55.296px": {
+        "tag": "h1",
+        "sample": "This page isn’t part of the collection.",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "home@1280": {
+    "landing": {
+      "logo": [
+        40,
+        17,
+        108,
+        30
+      ],
+      "slot": [
+        40,
+        17,
+        108,
+        30
+      ]
+    },
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 2872,
+    "headerLogo": {
+      "x": 40,
+      "y": 1458,
+      "w": 108,
+      "h": 30
+    },
+    "h1": null,
+    "mainLeft": {
+      "x": 40,
+      "y": 896,
+      "w": 1200,
+      "h": 184
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 2769,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "",
+        "w": 1280,
+        "h": 800,
+        "top": 640,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 580,
+        "h": 725,
+        "top": 1152,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 580,
+        "h": 725,
+        "top": 1152,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 580,
+        "h": 725,
+        "top": 1152,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 13px w400 lsnormal lh20.8px": {
+        "tag": "h1",
+        "sample": "LABSSA",
+        "lines": 0
+      },
+      "serif 92.16px w400 ls-1.8432px lh92.16px": {
+        "tag": "h2",
+        "sample": "First collection.Two pieces.",
+        "lines": 2
+      },
+      "serif 39.68px w400 ls-0.3968px lh46.8224px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(0, 0, 0, 0)",
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": [
+      "source: "
+    ]
+  },
+  "shop@1280": {
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 1520,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Collection 01",
+      "size": "11px",
+      "h": 95,
+      "w": 1280
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 1280,
+      "h": 95
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1417,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 580,
+        "h": 725,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 580,
+        "h": 725,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 580,
+        "h": 725,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 580,
+        "h": 725,
+        "top": 159,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 39.68px w400 ls-0.3968px lh46.8224px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "product@1280": {
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 3916,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "The Knit Hoodie",
+      "size": "53.76px",
+      "h": 112,
+      "w": 368
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 3813,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 768,
+        "h": 960,
+        "top": 64,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory knit hoodie seen from th",
+        "w": 768,
+        "h": 960,
+        "top": 1024,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 896,
+        "h": 1120,
+        "top": 2160,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 896,
+        "h": 1120,
+        "top": 2160,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 53.76px w400 ls-0.8064px lh55.9104px": {
+        "tag": "h1",
+        "sample": "The Knit Hoodie",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      },
+      "serif 39.68px w400 ls-0.3968px lh46.8224px": {
+        "tag": "h3",
+        "sample": "The Brushed Jacket",
+        "lines": 1
+      }
+    },
+    "radius": [
+      "input.absolute size-full cursor-[inherit] opac r=50%"
+    ],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgba(17, 17, 17, 0.5)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "about@1280": {
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 3637,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Few things, made with great care.",
+      "size": "92.16px",
+      "h": 504,
+      "w": 1028
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 1028,
+      "h": 504
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 3534,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "A train passing through a stat",
+        "w": 580,
+        "h": 725,
+        "top": 568,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a zip edged in b",
+        "w": 580,
+        "h": 725,
+        "top": 1453,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a brushed collar",
+        "w": 580,
+        "h": 725,
+        "top": 2338,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 92.16px w400 ls-1.8432px lh92.16px": {
+        "tag": "h1",
+        "sample": "Few things, made with great care.",
+        "lines": 5
+      },
+      "serif 39.68px w400 ls-0.3968px lh46.8224px": {
+        "tag": "p",
+        "sample": "LABSSA begins with two pieces. Not a season, not a",
+        "lines": 9
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "contact@1280": {
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 1243,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Contact",
+      "size": "92.16px",
+      "h": 188,
+      "w": 580
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 580,
+      "h": 188
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1140,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 92.16px w400 ls-1.8432px lh92.16px": {
+        "tag": "h1",
+        "sample": "Contact",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "p",
+        "sample": "Questions about a piece, a size or an order. We re",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "faq@1280": {
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 1591,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "FAQ",
+      "size": "92.16px",
+      "h": 284,
+      "w": 1200
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 1200,
+      "h": 284
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1488,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 92.16px w400 ls-1.8432px lh92.16px": {
+        "tag": "h1",
+        "sample": "FAQ",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Delivery est",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "privacy@1280": {
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 1591,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Privacy Policy",
+      "size": "92.16px",
+      "h": 284,
+      "w": 1200
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 1200,
+      "h": 284
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1488,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 92.16px w400 ls-1.8432px lh92.16px": {
+        "tag": "h1",
+        "sample": "Privacy Policy",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Legal entity",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "404@1280": {
+    "vw": 1280,
+    "overflowX": false,
+    "pageHeight": 1245,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "This page isn’t part of the collection.",
+      "size": "92.16px",
+      "h": 184,
+      "w": 799
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 247,
+      "w": 1200,
+      "h": 15
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1142,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 92.16px w400 ls-1.8432px lh92.16px": {
+        "tag": "h1",
+        "sample": "This page isn’t part of the collection.",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "home@1440": {
+    "landing": {
+      "logo": [
+        40,
+        17,
+        108,
+        30
+      ],
+      "slot": [
+        40,
+        17,
+        108,
+        30
+      ]
+    },
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 3228,
+    "headerLogo": {
+      "x": 40,
+      "y": 1638,
+      "w": 108,
+      "h": 30
+    },
+    "h1": null,
+    "mainLeft": {
+      "x": 40,
+      "y": 1008,
+      "w": 1360,
+      "h": 207
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 3125,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "",
+        "w": 1440,
+        "h": 900,
+        "top": 720,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 660,
+        "h": 825,
+        "top": 1296,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 660,
+        "h": 825,
+        "top": 1296,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 660,
+        "h": 825,
+        "top": 1296,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 13px w400 lsnormal lh20.8px": {
+        "tag": "h1",
+        "sample": "LABSSA",
+        "lines": 0
+      },
+      "serif 103.68px w400 ls-2.0736px lh103.68px": {
+        "tag": "h2",
+        "sample": "First collection.Two pieces.",
+        "lines": 2
+      },
+      "serif 44.64px w400 ls-0.4464px lh52.6752px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(0, 0, 0, 0)",
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": [
+      "source: "
+    ]
+  },
+  "shop@1440": {
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 1626,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Collection 01",
+      "size": "11px",
+      "h": 95,
+      "w": 1440
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 1440,
+      "h": 95
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1523,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 660,
+        "h": 825,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 660,
+        "h": 825,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 660,
+        "h": 825,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 660,
+        "h": 825,
+        "top": 159,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 44.64px w400 ls-0.4464px lh52.6752px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "product@1440": {
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 4162,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "The Knit Hoodie",
+      "size": "60.48px",
+      "h": 126,
+      "w": 432
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 4059,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 864,
+        "h": 1080,
+        "top": 64,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory knit hoodie seen from th",
+        "w": 864,
+        "h": 1080,
+        "top": 1144,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 896,
+        "h": 1120,
+        "top": 2400,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 896,
+        "h": 1120,
+        "top": 2400,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 60.48px w400 ls-0.9072px lh62.8992px": {
+        "tag": "h1",
+        "sample": "The Knit Hoodie",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      },
+      "serif 44.64px w400 ls-0.4464px lh52.6752px": {
+        "tag": "h3",
+        "sample": "The Brushed Jacket",
+        "lines": 1
+      }
+    },
+    "radius": [
+      "input.absolute size-full cursor-[inherit] opac r=50%"
+    ],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgba(17, 17, 17, 0.5)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "about@1440": {
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 3960,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Few things, made with great care.",
+      "size": "103.68px",
+      "h": 527,
+      "w": 1156
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 1156,
+      "h": 527
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 3857,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "A train passing through a stat",
+        "w": 660,
+        "h": 825,
+        "top": 591,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a zip edged in b",
+        "w": 660,
+        "h": 825,
+        "top": 1576,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a brushed collar",
+        "w": 660,
+        "h": 825,
+        "top": 2561,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 103.68px w400 ls-2.0736px lh103.68px": {
+        "tag": "h1",
+        "sample": "Few things, made with great care.",
+        "lines": 5
+      },
+      "serif 44.64px w400 ls-0.4464px lh52.6752px": {
+        "tag": "p",
+        "sample": "LABSSA begins with two pieces. Not a season, not a",
+        "lines": 9
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "contact@1440": {
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 1243,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Contact",
+      "size": "103.68px",
+      "h": 200,
+      "w": 660
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 660,
+      "h": 200
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1140,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 103.68px w400 ls-2.0736px lh103.68px": {
+        "tag": "h1",
+        "sample": "Contact",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "p",
+        "sample": "Questions about a piece, a size or an order. We re",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "faq@1440": {
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 1602,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "FAQ",
+      "size": "103.68px",
+      "h": 296,
+      "w": 1360
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 1360,
+      "h": 296
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1499,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 103.68px w400 ls-2.0736px lh103.68px": {
+        "tag": "h1",
+        "sample": "FAQ",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Delivery est",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "privacy@1440": {
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 1602,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Privacy Policy",
+      "size": "103.68px",
+      "h": 296,
+      "w": 1360
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 1360,
+      "h": 296
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1499,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 103.68px w400 ls-2.0736px lh103.68px": {
+        "tag": "h1",
+        "sample": "Privacy Policy",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Legal entity",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "404@1440": {
+    "vw": 1440,
+    "overflowX": false,
+    "pageHeight": 1345,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "This page isn’t part of the collection.",
+      "size": "103.68px",
+      "h": 207,
+      "w": 899
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 285,
+      "w": 1360,
+      "h": 15
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1242,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 103.68px w400 ls-2.0736px lh103.68px": {
+        "tag": "h1",
+        "sample": "This page isn’t part of the collection.",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "home@1920": {
+    "landing": {
+      "logo": [
+        40,
+        17,
+        108,
+        30
+      ],
+      "slot": [
+        40,
+        17,
+        108,
+        30
+      ]
+    },
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 3847,
+    "headerLogo": {
+      "x": 40,
+      "y": 1962,
+      "w": 108,
+      "h": 30
+    },
+    "h1": null,
+    "mainLeft": {
+      "x": 40,
+      "y": 1210,
+      "w": 1840,
+      "h": 224
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 3744,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "",
+        "w": 1920,
+        "h": 1080,
+        "top": 864,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 900,
+        "h": 1125,
+        "top": 1531,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 900,
+        "h": 1125,
+        "top": 1531,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 900,
+        "h": 1125,
+        "top": 1531,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 13px w400 lsnormal lh20.8px": {
+        "tag": "h1",
+        "sample": "LABSSA",
+        "lines": 0
+      },
+      "serif 112px w400 ls-2.24px lh112px": {
+        "tag": "h2",
+        "sample": "First collection.Two pieces.",
+        "lines": 2
+      },
+      "serif 48px w400 ls-0.48px lh56.64px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(0, 0, 0, 0)",
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": [
+      "source: "
+    ]
+  },
+  "shop@1920": {
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 1930,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Collection 01",
+      "size": "11px",
+      "h": 95,
+      "w": 1920
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 1920,
+      "h": 95
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1827,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 900,
+        "h": 1125,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 900,
+        "h": 1125,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 900,
+        "h": 1125,
+        "top": 159,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 900,
+        "h": 1125,
+        "top": 159,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 48px w400 ls-0.48px lh56.64px": {
+        "tag": "h2",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "product@1920": {
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 4886,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "The Knit Hoodie",
+      "size": "64px",
+      "h": 67,
+      "w": 624
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 4783,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "Ivory half-zip knit hoodie wit",
+        "w": 1152,
+        "h": 1440,
+        "top": 64,
+        "fit": "cover"
+      },
+      {
+        "alt": "Ivory knit hoodie seen from th",
+        "w": 1152,
+        "h": 1440,
+        "top": 1504,
+        "fit": "cover"
+      },
+      {
+        "alt": "Dark brown brushed jacket with",
+        "w": 896,
+        "h": 1120,
+        "top": 3120,
+        "fit": "cover"
+      },
+      {
+        "alt": "",
+        "w": 896,
+        "h": 1120,
+        "top": 3120,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 64px w400 ls-0.96px lh66.56px": {
+        "tag": "h1",
+        "sample": "The Knit Hoodie",
+        "lines": 1
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "span",
+        "sample": "$390",
+        "lines": 1
+      },
+      "serif 48px w400 ls-0.48px lh56.64px": {
+        "tag": "h3",
+        "sample": "The Brushed Jacket",
+        "lines": 1
+      }
+    },
+    "radius": [
+      "input.absolute size-full cursor-[inherit] opac r=50%"
+    ],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgba(17, 17, 17, 0.5)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "about@1920": {
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 4876,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Few things, made with great care.",
+      "size": "112px",
+      "h": 544,
+      "w": 1249
+    },
+    "mainLeft": {
+      "x": 0,
+      "y": 64,
+      "w": 1249,
+      "h": 544
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 4773,
+      "w": 224,
+      "h": 63
+    },
+    "images": [
+      {
+        "alt": "A train passing through a stat",
+        "w": 900,
+        "h": 1125,
+        "top": 608,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a zip edged in b",
+        "w": 900,
+        "h": 1125,
+        "top": 1893,
+        "fit": "cover"
+      },
+      {
+        "alt": "Close view of a brushed collar",
+        "w": 900,
+        "h": 1125,
+        "top": 3178,
+        "fit": "cover"
+      }
+    ],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 112px w400 ls-2.24px lh112px": {
+        "tag": "h1",
+        "sample": "Few things, made with great care.",
+        "lines": 5
+      },
+      "serif 48px w400 ls-0.48px lh56.64px": {
+        "tag": "p",
+        "sample": "LABSSA begins with two pieces. Not a season, not a",
+        "lines": 7
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "contact@1920": {
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 1243,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Contact",
+      "size": "112px",
+      "h": 208,
+      "w": 900
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 900,
+      "h": 208
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1140,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 112px w400 ls-2.24px lh112px": {
+        "tag": "h1",
+        "sample": "Contact",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "p",
+        "sample": "Questions about a piece, a size or an order. We re",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "faq@1920": {
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 1611,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "FAQ",
+      "size": "112px",
+      "h": 304,
+      "w": 1840
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 1840,
+      "h": 304
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1508,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 112px w400 ls-2.24px lh112px": {
+        "tag": "h1",
+        "sample": "FAQ",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Delivery est",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "privacy@1920": {
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 1611,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "Privacy Policy",
+      "size": "112px",
+      "h": 304,
+      "w": 1840
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 64,
+      "w": 1840,
+      "h": 304
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1508,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 112px w400 ls-2.24px lh112px": {
+        "tag": "h1",
+        "sample": "Privacy Policy",
+        "lines": 3
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "div",
+        "sample": "[PLACEHOLDER — replace before launch] Legal entity",
+        "lines": 2
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  },
+  "404@1920": {
+    "vw": 1920,
+    "overflowX": false,
+    "pageHeight": 1525,
+    "headerLogo": {
+      "x": 40,
+      "y": 17,
+      "w": 108,
+      "h": 30
+    },
+    "h1": {
+      "text": "This page isn’t part of the collection.",
+      "size": "112px",
+      "h": 224,
+      "w": 971
+    },
+    "mainLeft": {
+      "x": 40,
+      "y": 367,
+      "w": 1840,
+      "h": 15
+    },
+    "footerLogo": {
+      "x": 40,
+      "y": 1422,
+      "w": 224,
+      "h": 63
+    },
+    "images": [],
+    "fonts": {
+      "sans 11px w400 ls0.44px lh15.4px": {
+        "tag": "a",
+        "sample": "Skip to content",
+        "lines": 0
+      },
+      "serif 112px w400 ls-2.24px lh112px": {
+        "tag": "h1",
+        "sample": "This page isn’t part of the collection.",
+        "lines": 2
+      },
+      "sans 13px w400 lsnormal lh20.8px": {
+        "tag": "label",
+        "sample": "Email address",
+        "lines": 0
+      }
+    },
+    "radius": [],
+    "borders": [
+      "1px rgba(17, 17, 17, 0.12)",
+      "1px rgb(17, 17, 17)"
+    ],
+    "shadows": []
+  }
+}
