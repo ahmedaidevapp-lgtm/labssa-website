@@ -18,14 +18,14 @@ export function EmailForm({ id, action, label, submitLabel, hidden }: Props) {
   return (
     <form action={submit} noValidate>
       {hidden && Object.entries(hidden).map(([k, v]) => <input key={k} type="hidden" name={k} value={v} />)}
-      <div className="flex items-center border-b border-ink focus-within:shadow-[0_1px_0_0_var(--color-ink)]">
+      <div className="flex items-center border-b border-line-strong transition-colors duration-200 ease-quiet focus-within:border-ink">
         <label htmlFor={id} className="sr-only">{label}</label>
         <input
           id={id} name="email" type="email" autoComplete="email" placeholder={label} required
           aria-invalid={state.status === "error"} aria-describedby={`${id}-msg`}
           className="min-w-0 flex-1 bg-transparent py-3 text-base placeholder:text-muted focus-visible:outline-none md:text-small"
         />
-        <button type="submit" disabled={pending} aria-label={submitLabel} className="p-3 pr-0 transition-opacity duration-500 disabled:opacity-40">
+        <button type="submit" disabled={pending} aria-label={submitLabel} className="p-3 pr-0 transition-opacity duration-200 ease-quiet hover:opacity-60 disabled:opacity-40">
           <ArrowIcon />
         </button>
       </div>

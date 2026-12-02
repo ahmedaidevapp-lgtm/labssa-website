@@ -10,3 +10,10 @@ export const CloseIcon = ({ className = "w-(--icon)" }: P) => (
 export const ArrowIcon = ({ className = "w-(--icon)" }: P) => (
   <svg viewBox="0 0 22 10" className={className} {...base}><path d="M0 5h21M17 1l4 4-4 4" /></svg>
 );
+// 12px, 1px stroke, drawn on whole pixels so the lines stay crisp.
+export const PlusIcon = ({ className = "size-3" }: P) => (
+  <svg viewBox="0 0 12 12" className={className} {...base} shapeRendering="crispEdges"><path d="M0 6.5h12M6.5 0v12" /></svg>
+);
+export const MinusIcon = ({ className = "size-3" }: P) => (
+  <svg viewBox="0 0 12 12" className={className} {...base} shapeRendering="crispEdges"><path d="M0 6.5h12" /></svg>
+);

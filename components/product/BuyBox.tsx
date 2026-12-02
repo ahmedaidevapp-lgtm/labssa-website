@@ -53,12 +53,13 @@ export function BuyBox({ product }: { product: Product }) {
               <span className="label" aria-hidden="true">Size</span>
               {hasGuide && <button type="button" className="label drawn" aria-haspopup="dialog" onClick={() => setGuide(true)}>Size guide</button>}
             </div>
-            <div className="flex">
+            {/* Equal boxes, equal gaps. Selected: ink fill. Sold out: a thin diagonal strike. */}
+            <div className="grid grid-flow-col auto-cols-fr gap-2">
               {product.sizes.map((s) => (
-                <label key={s.variantId} className={`relative -ml-px flex h-12 flex-1 items-center justify-center border border-line-strong transition-colors duration-500 first:ml-0 has-checked:z-10 has-checked:border-ink has-checked:shadow-[inset_0_0_0_1px_var(--color-ink)] has-focus-visible:z-20 has-focus-visible:outline has-focus-visible:outline-offset-4 ${s.available ? "cursor-pointer hover:border-ink hover:z-10" : "cursor-not-allowed text-muted"}`}>
-                  <input type="radio" name="size" value={s.variantId} className="absolute size-full cursor-[inherit] opacity-0"
+                <label key={s.variantId} className={`relative flex h-11 items-center justify-center border border-line-strong transition-colors duration-200 ease-quiet has-checked:border-ink has-checked:bg-ink has-checked:text-bg has-focus-visible:outline has-focus-visible:outline-offset-3 has-focus-visible:outline-ink ${s.available ? "cursor-pointer hover:border-ink" : "strike cursor-not-allowed text-muted"}`}>
+                  <input type="radio" name="size" value={s.variantId} className="absolute size-full cursor-[inherit] appearance-none rounded-none opacity-0"
                     checked={variantId === s.variantId} disabled={!s.available} onChange={() => setVariantId(s.variantId)} />
-                  <span className={`label ${s.available ? "" : "line-through"}`}>{s.label}</span>
+                  <span className="label [text-box:trim-both_cap_alphabetic]">{s.label}</span>
                   {!s.available && <span className="sr-only">, sold out</span>}
                 </label>
               ))}
@@ -66,20 +67,20 @@ export function BuyBox({ product }: { product: Product }) {
           </fieldset>
           <button
             ref={button} type="button" onClick={submit} disabled={!variantId} aria-disabled={!variantId || pending}
-            className="label btn mt-6 w-full border border-ink bg-ink text-bg transition-opacity duration-500 hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-40"
+            className="label btn mt-6 w-full border border-ink bg-ink text-bg enabled:hover:opacity-80 disabled:cursor-not-allowed disabled:border-line-strong disabled:bg-transparent disabled:text-muted"
           >
             {variantId ? "Add to bag" : "Select a size"}
           </button>
           <p role="status" className="min-h-12 pt-2 text-small">{error}</p>
           <div
-            className={`fixed inset-x-0 z-30 flex items-center gap-6 border-t border-line bg-bg pl-(--gutter) transition-[transform,opacity,visibility] duration-500 ease-quiet md:hidden ${bar ? "" : "invisible translate-y-full opacity-0"}`}
+            className={`fixed inset-x-0 z-30 flex items-center gap-4 border-t border-line bg-bg px-(--gutter) pt-3 pb-[max(12px,env(safe-area-inset-bottom))] transition-[transform,opacity,visibility] duration-500 ease-quiet md:hidden ${bar ? "" : "invisible translate-y-full opacity-0"}`}
             style={{ bottom: "var(--banner-h)" }}
           >
-            <div className="min-w-0 flex-1 pb-[env(safe-area-inset-bottom)]">
+            <div className="min-w-0 flex-1">
               <p className="truncate">{product.title}</p>
               <p className="text-small text-muted"><Price usd={product.priceUSD} eur={product.priceEUR} /></p>
             </div>
-            <button type="button" onClick={barAction} aria-disabled={pending} className="label self-stretch bg-ink px-8 py-6 pb-[calc(1.5rem+env(safe-area-inset-bottom))] text-bg">
+            <button type="button" onClick={barAction} aria-disabled={pending} className="label btn shrink-0 border border-ink bg-ink px-6 text-bg hover:opacity-80">
               {variantId ? "Add to bag" : "Select a size"}
             </button>
           </div>
@@ -124,7 +125,8 @@ function Row({ title, open, children }: { title: string; open?: boolean; childre
     <details name="product-info" open={open} className="group border-b border-line">
       <summary className="flex list-none items-center justify-between py-4">
         <h2 className="label font-sans">{title}</h2>
-        <span aria-hidden="true" className="relative size-2.5 before:absolute before:inset-x-0 before:top-1/2 before:h-px before:bg-ink after:absolute after:inset-y-0 after:left-1/2 after:w-px after:bg-ink after:transition-transform after:duration-500 group-open:after:scale-y-0" />
+        {/* 12px plus that becomes a minus: 1px lines on whole pixels, centred on the label. */}
+        <span aria-hidden="true" className="relative size-3 shrink-0 before:absolute before:inset-x-0 before:top-1.5 before:h-px before:bg-ink after:absolute after:inset-y-0 after:left-1.5 after:w-px after:bg-ink after:transition-transform after:duration-200 group-open:after:scale-y-0" />
       </summary>
       <div className="reveal max-w-(--measure) pb-6 pr-8 text-small">{children}</div>
     </details>

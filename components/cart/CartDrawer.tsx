@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useStore } from "@/components/providers/store";
-import { CloseIcon } from "@/components/ui/icons";
+import { CloseIcon, MinusIcon, PlusIcon } from "@/components/ui/icons";
 import { Modal } from "@/components/ui/Modal";
 import { formatMoney } from "@/lib/money";
 import { MAX_QUANTITY } from "@/lib/types";
@@ -39,7 +39,7 @@ export function CartDrawer() {
         </div>
       ) : (
         <>
-          <ul className="px-pad flex-1 overflow-y-auto overscroll-contain">
+          <ul className="px-pad thin-scroll flex-1 overflow-y-auto overscroll-contain">
             {lines.map((l) => (
               <li key={l.id} className="grid grid-cols-[6.5rem_1fr] gap-6 border-b border-line py-6 last:border-0 md:grid-cols-[9rem_1fr] md:gap-8">
                 <Link href={`/products/${l.handle}`} onClick={closePanel} className="relative block aspect-4/5" tabIndex={-1} aria-hidden="true">
@@ -55,11 +55,11 @@ export function CartDrawer() {
                   <p className="mt-1 text-small text-muted">{[l.color, l.size].filter(Boolean).join(", ")}</p>
                   <div className="mt-auto flex items-center justify-between pt-6">
                     <div className="-ml-3 flex items-center" role="group" aria-label={`Quantity of ${l.title}, size ${l.size}`}>
-                      <button type="button" className="size-10 disabled:opacity-40" disabled={l.quantity <= 1}
-                        aria-disabled={pending} aria-label="Decrease quantity" onClick={() => !pending && change(l.id, l.quantity - 1)}>−</button>
+                      <button type="button" className="flex size-10 items-center justify-center disabled:opacity-40" disabled={l.quantity <= 1}
+                        aria-disabled={pending} aria-label="Decrease quantity" onClick={() => !pending && change(l.id, l.quantity - 1)}><MinusIcon /></button>
                       <span className="w-6 text-center text-small tabular-nums">{l.quantity}</span>
-                      <button type="button" className="size-10 disabled:opacity-40" disabled={l.quantity >= MAX_QUANTITY}
-                        aria-disabled={pending} aria-label="Increase quantity" onClick={() => !pending && change(l.id, l.quantity + 1)}>+</button>
+                      <button type="button" className="flex size-10 items-center justify-center disabled:opacity-40" disabled={l.quantity >= MAX_QUANTITY}
+                        aria-disabled={pending} aria-label="Increase quantity" onClick={() => !pending && change(l.id, l.quantity + 1)}><PlusIcon /></button>
                     </div>
                     <button type="button" className="label drawn" aria-disabled={pending}
                       aria-label={`Remove ${l.title}, size ${l.size}`} onClick={() => !pending && change(l.id, 0)}>Remove</button>
@@ -77,7 +77,7 @@ export function CartDrawer() {
             </div>
             <p className="mt-1 text-small text-muted">Shipping and taxes calculated at checkout</p>
             {/* Shopify's hosted checkout: a normal navigation, the site never handles card data. */}
-            <a href={cart!.checkoutUrl} className="label btn mt-6 border border-ink transition-opacity duration-500 hover:opacity-60">
+            <a href={cart!.checkoutUrl} className="label btn mt-6 border border-ink hover:bg-ink hover:text-bg">
               Checkout
             </a>
           </div>

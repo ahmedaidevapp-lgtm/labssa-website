@@ -10,8 +10,11 @@
   --color-bg-cream: #F5F0E6; /* option A */
   --color-bg-alt: #FFFFFF; /* option B */
   --color-bg: var(--color-bg-cream); /* ← change this one line to switch the site */
-  --color-line: rgba(17, 17, 17, 0.12); /* hairlines */
-  --color-line-strong: rgba(17, 17, 17, 0.5); /* control outlines (3:1 contrast) */
+  /* CONTOURS: every border is 1px solid. Two tones only, by role:
+     line = dividers, panels, edges. line-strong = the resting outline of a control the visitor
+     operates (size boxes, inputs), kept at 3:1 contrast as WCAG requires. Ink = selected / focused. */
+  --color-line: rgba(17, 17, 17, 0.12);
+  --color-line-strong: rgba(17, 17, 17, 0.5);
   --color-muted: rgba(17, 17, 17, 0.66);
   --color-on-video: #F5F0E6;
   --color-scrim: rgba(17, 17, 17, 0.36);
@@ -42,6 +45,8 @@
   --text-label--letter-spacing: 0.08em;
 
   --ease-quiet: cubic-bezier(0.22, 0.61, 0.36, 1);
+  /* Square corners everywhere: no rounded-* utilities exist. */
+  --radius-*: initial;
   --breakpoint-xs: 24rem;
 }
 
@@ -122,7 +127,10 @@ html[data-bg="alt"] { --color-bg: var(--color-bg-alt); }
   p { text-wrap: pretty; }
   button, a, summary, label { touch-action: manipulation; }
   button:not(:disabled), summary { cursor: pointer; }
-  :focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+  /* Keyboard focus only (never on mouse click): 1px, 3px clear of the element. */
+  :focus-visible { outline: 1px solid currentColor; outline-offset: 3px; }
+  /* No browser or iOS rounding, bevels or inner shadows on form controls. */
+  input:not([type="radio"], [type="checkbox"]), select, textarea, button { border-radius: 0; -webkit-appearance: none; appearance: none; box-shadow: none; }
   ::selection { background: var(--color-ink); color: var(--color-bg); }
   summary::-webkit-details-marker { display: none; }
 }
@@ -133,7 +141,25 @@ html[data-bg="alt"] { --color-bg: var(--color-bg-alt); }
 @utility px-pad { padding-inline: var(--pad); }
 @utility pt-header { padding-top: var(--header-h); }
 /* One button size site-wide: text centred in a fixed height, never sized by padding. */
-@utility btn { display: flex; align-items: center; justify-content: center; height: var(--control-h); padding-inline: 48px; }
+@utility btn {
+  display: flex; align-items: center; justify-content: center;
+  height: var(--control-h);
+  /* Trim the line box to cap height so uppercase labels sit optically centred (where supported). */
+  text-box: trim-both cap alphabetic;
+  transition: opacity 200ms var(--ease-quiet), background-color 200ms var(--ease-quiet), color 200ms var(--ease-quiet), border-color 200ms var(--ease-quiet);
+}
+/* An option that cannot be chosen (sold-out size): one thin diagonal across the box. */
+@utility strike {
+  background: linear-gradient(to top right, transparent calc(50% - 0.5px), var(--color-line-strong) calc(50% - 0.5px), var(--color-line-strong) calc(50% + 0.5px), transparent calc(50% + 0.5px));
+}
+/* Thin, quiet scrollbar for scrolling panels (cart drawer). */
+@utility thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+  &::-webkit-scrollbar { width: 4px; }
+  &::-webkit-scrollbar-thumb { background: var(--color-line-strong); }
+  &::-webkit-scrollbar-track { background: transparent; }
+}
 /* A product photo inside its frame: whole garment, centred, consistent breathing room. */
 @utility frame-img { object-fit: contain; padding: var(--frame-pad); }
 
