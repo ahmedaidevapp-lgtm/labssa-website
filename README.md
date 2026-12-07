@@ -33,17 +33,24 @@ npm run build && npm start
 3. In Shopify Markets, set up a USD market (US) and a EUR market that includes `SHOPIFY_EUR_COUNTRY`.
 4. Upload the transparent cut-outs, not the studio originals, as product images.
 
-## Hosting (Netlify)
+## Hosting (Cloudflare Workers, free plan)
 
-Settings are in `netlify.toml`; Netlify detects Next.js and adds its runtime on its own.
+Runs through OpenNext (`open-next.config.ts`, `wrangler.jsonc`). `npm run preview` builds and runs it locally in
+Cloudflare's runtime; pushes to `main` deploy once the repo is connected.
 
-1. On netlify.com: **Add new project → Import from Git → GitHub**, pick `labssa-website`, deploy.
-2. **Site configuration → Environment variables:** `NEXT_PUBLIC_SITE_URL=https://yourdomain.com`, and later the
-   `SHOPIFY_` values. Then redeploy (**Deploys → Trigger deploy**).
-3. **Domain management → Add a domain** (both `yourdomain.com` and `www`). In Squarespace (**Domains → DNS →
-   DNS Settings**): delete the Squarespace defaults, then add the custom records Netlify shows, normally
-   `@` A `75.2.60.5` and `www` CNAME `<your-site>.netlify.app`.
-4. HTTPS is issued automatically once DNS resolves. Every push to `main` redeploys.
+1. **Connect the repo:** Cloudflare dashboard > **Workers & Pages > Create > Import a repository** > GitHub >
+   `labssa-website`. Project name `labssa` (must match `name` in `wrangler.jsonc`).
+   Build command `npx opennextjs-cloudflare build`, deploy command `npx opennextjs-cloudflare deploy`.
+2. **Variables** (Settings > Build > Variables, because pages are built ahead): `NEXT_PUBLIC_SITE_URL=https://shoplabssa.com`.
+   Later the `SHOPIFY_` values, in both Build variables and Settings > Variables and Secrets (as secrets).
+3. **Domain:** add `shoplabssa.com` to Cloudflare (**Add a domain**, Free plan), check the imported DNS records, then
+   in Squarespace (**Domains > shoplabssa.com > DNS > Nameservers > Use custom nameservers**) enter the two Cloudflare
+   nameservers. When Cloudflare says the domain is active: Worker > **Settings > Domains & Routes > Add > Custom
+   domain**, add `shoplabssa.com` and `www.shoplabssa.com`. Then **Rules > Redirect Rules** (template "Redirect from
+   WWW to root") so `www` goes to the bare domain.
+4. **When Shopify is live:** pages are currently served exactly as built (fine in mock mode). For prices to refresh
+   on their own timer, create an R2 bucket `labssa-opennext-cache`, add it to `wrangler.jsonc` as
+   `NEXT_INC_CACHE_R2_BUCKET`, and switch `open-next.config.ts` to the R2 incremental cache.
 
 ## Before launch
 

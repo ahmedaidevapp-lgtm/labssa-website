@@ -44,3 +44,8 @@ next-env.d.ts
 
 # large source video (put it through `npm run video`)
 /assets/*.mp4
+
+# cloudflare
+.open-next
+.wrangler
+.dev.vars*
